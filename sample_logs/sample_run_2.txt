@@ -1,0 +1,33 @@
+SAMPLE RUN 2 – FAILURE RECOVERY
+
+Project: Autonomous AI Research Agent
+
+Research Goal:
+Research the latest developments in Artificial Intelligence and calculate the percentage growth from 100 to 150.
+
+Execution Plan:
+1. Search for recent developments in Artificial Intelligence.
+2. Calculate percentage growth from 100 to 150.
+3. Generate a final research report.
+
+Failure Simulation:
+During the first web search attempt, a temporary timeout error was deliberately simulated.
+
+Error:
+Simulated temporary tool timeout.
+
+Recovery Process:
+- Attempt 1: Failed due to simulated timeout.
+- The agent detected the failure.
+- The agent automatically initiated a retry.
+- Attempt 2: Web search completed successfully.
+- Five search results were retrieved.
+
+Calculator Tool:
+- Input: ((150 - 100) / 100) * 100
+- Output: 50%
+
+Final Execution Status: SUCCESS
+
+Conclusion:
+The agent successfully recovered from a temporary tool failure without requiring manual intervention and completed the research task.
