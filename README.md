@@ -62,29 +62,33 @@ autonomous-ai-research-agent/
 7. The agent displays the final execution status.
 
 
+
 ## Architecture Diagram
 
 ```mermaid
 flowchart TD
-    A[User Research Goal] --> B[Main Application]
-    B --> C[Autonomous AI Agent]
-    C --> D[Gemini AI Planner]
-    D --> E[Create Execution Plan]
-    E --> F[Gemini Tool Selection]
-    F --> G{Select Tool}
-    G -->|Search| H[Web Search Tool]
-    G -->|Calculation| I[Calculator Tool]
-    G -->|No Tool| J[Continue]
-    H --> K[Collect Results]
+    A["User Research Goal"] --> B["Main Application"]
+    B --> C["Autonomous AI Agent"]
+    C --> D["Gemini AI Planner"]
+    D --> E["Create Execution Plan"]
+    E --> F["Gemini Tool Selection"]
+    F --> G{"Select Tool"}
+
+    G -->|Web Search| H["Web Search Tool"]
+    G -->|Calculation| I["Calculator Tool"]
+    G -->|No Tool| J["Continue"]
+
+    H --> K["Collect Results"]
     I --> K
     J --> K
-    K --> L{Execution Successful?}
-    L -->|No| M[Retry Operation]
+
+    K --> L{"Execution Successful?"}
+    L -->|No| M["Retry Operation"]
     M --> F
-    L -->|Yes| N[Collect Observations]
-    N --> O[Gemini Report Generator]
-    O --> P[Final Research Report]
-</mermaid>
+    L -->|Yes| N["Collect Observations"]
+
+    N --> O["Gemini Report Generator"]
+    O --> P["Final Research Report"]
 ```
 
 
